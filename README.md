@@ -1,6 +1,6 @@
 # portsmith
 
-A local port management CLI for macOS and Linux.
+A local port management CLI for macOS, Linux, and Windows.
 
 ## Installation
 
@@ -85,7 +85,7 @@ portsmith profiles
 ## Requirements
 
 - Python 3.10+
-- macOS or Linux (Windows is not supported)
+- macOS, Linux, or Windows
 
 ## Notes
 
