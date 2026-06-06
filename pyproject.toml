@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "portman"
+name = "portman-cli"
 version = "0.1.0"
 description = "Local port management CLI — list, kill, watch, and snapshot listening ports"
 readme = "README.md"
