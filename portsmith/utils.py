@@ -83,6 +83,6 @@ def get_user_pids() -> set[int]:
 
 def get_profiles_dir():
     from pathlib import Path
-    d = Path.home() / ".portman" / "profiles"
+    d = Path.home() / ".portsmith" / "profiles"
     d.mkdir(parents=True, exist_ok=True)
     return d

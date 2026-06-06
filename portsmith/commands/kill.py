@@ -1,7 +1,7 @@
 import typer
 import psutil
 from rich.console import Console
-from portman.utils import check_platform, get_listening_ports
+from portsmith.utils import check_platform, get_listening_ports
 
 console = Console()
 

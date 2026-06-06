@@ -3,7 +3,7 @@ import typer
 from rich.console import Console
 from rich.table import Table
 from rich.live import Live
-from portman.utils import check_platform, get_listening_ports, get_user_pids, PortInfo
+from portsmith.utils import check_platform, get_listening_ports, get_user_pids, PortInfo
 
 console = Console()
 

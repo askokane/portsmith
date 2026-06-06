@@ -1,7 +1,7 @@
 import json
 from rich.console import Console
 from rich.table import Table
-from portman.utils import check_platform, get_profiles_dir
+from portsmith.utils import check_platform, get_profiles_dir
 
 console = Console()
 
@@ -13,7 +13,7 @@ def command() -> None:
     files = sorted(profiles_dir.glob("*.json"))
 
     if not files:
-        console.print("[yellow]No saved profiles. Use 'portman save <name>' to create one.[/yellow]")
+        console.print("[yellow]No saved profiles. Use 'portsmith save <name>' to create one.[/yellow]")
         return
 
     table = Table(

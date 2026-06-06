@@ -2,7 +2,7 @@ import json
 from datetime import datetime
 import typer
 from rich.console import Console
-from portman.utils import check_platform, get_listening_ports, get_profiles_dir
+from portsmith.utils import check_platform, get_listening_ports, get_profiles_dir
 
 console = Console()
 
@@ -10,7 +10,7 @@ console = Console()
 def command(
     name: str = typer.Argument(..., help="Name for the profile snapshot"),
 ) -> None:
-    """Save a snapshot of currently active user ports (>=1024) to ~/.portman/profiles/<name>.json."""
+    """Save a snapshot of currently active user ports (>=1024) to ~/.portsmith/profiles/<name>.json."""
     check_platform()
     ports = get_listening_ports()
     user_ports = [p for p in ports if not p.is_system()]

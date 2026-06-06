@@ -1,9 +1,9 @@
 import typer
-from portman.commands import list_ports, kill, watch, save, restore, profiles
+from portsmith.commands import list_ports, kill, watch, save, restore, profiles
 
 app = typer.Typer(
-    name="portman",
-    help="portman — local port management CLI",
+    name="portsmith",
+    help="portsmith — local port management CLI",
     no_args_is_help=True,
 )
 
